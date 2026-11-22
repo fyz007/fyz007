@@ -23,8 +23,8 @@ An Android app for reserving campsites through a lottery: owners list campsites,
 
 `Kotlin` `Jetpack Compose` `Firebase Firestore` `JUnit`
 
-- Wrote the lottery draw, with unit tests: after a campsite's registration period ends, it picks winners at random from the waitlist and saves them to Firestore. The app has no server, so the draw runs when the app starts.
-- Wrote the input checks behind the owner's register-campsite form, with unit tests: required fields, number fields, and the registration and booking periods.
+- Wrote the lottery draw, with unit tests ([PR #97](https://github.com/CMPUT301F26utopia/Utopia-campsite/pull/97)): after a campsite's registration period ends, it picks winners at random from the waitlist and saves them to Firestore. The app has no server, so the draw runs when the app starts.
+- Wrote the input checks behind the owner's register-campsite form, with unit tests ([PR #70](https://github.com/CMPUT301F26utopia/Utopia-campsite/pull/70)): required fields, number fields, and the registration and booking periods.
 - Created the first versions of the campsite summary row and details screen; wrote the project README, UML class diagram and CRC cards.
 
 ### [Autism Edmonton Learning Platform](https://github.com/fyz007/LimitlessMind) · natHacks / natIgnite 2026, 4th place
@@ -38,7 +38,7 @@ An accessible learning-platform prototype, built in a 40-hour team hackathon, th
 ## Skills
 
 - **Languages:** C/C++, Python, TypeScript/JavaScript, Kotlin, SQL
-- **Robotics and embedded:** ROS 1/ROS 2, Jetson Orin NX, RK3588, MQTT (EMQX)
+- **Robotics and embedded:** ROS, Jetson Orin NX, RK3588, MQTT (EMQX)
 - **Computer vision:** YOLO, Grounding DINO, NMS and multi-frame filtering
 - **Web and mobile:** Vue 3, React, Next.js, Jetpack Compose, Firebase, Supabase
 - **Tools:** Git, Linux, GDB, Valgrind
