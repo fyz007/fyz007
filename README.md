@@ -13,7 +13,7 @@ AI Software Intern at Zhangdong TurboMobile Technology, Guangzhou. The code belo
 
 `Python` `C++` `Jetson Orin NX` `MQTT (EMQX)` `Grounding DINO` `YOLO` `Vue 3 + TypeScript`
 
-- Noticeably cut Grounding DINO false positives with a Python post-processing module the team enabled, using cross-class NMS, per-class score and area limits, and multi-frame voting. Also pinpointed why no single threshold could work: across 20+ frames, scissors scored 0.50–0.52 as "cigarette pack" but only 0.35–0.43 as scissors.
+- Pinpointed why no single threshold could stop Grounding DINO false positives: across 20+ frames, scissors scored 0.50–0.52 as "cigarette pack" but only 0.35–0.43 as scissors. Wrote a Python post-processing module the team enabled, using cross-class NMS, per-class score and area limits, and multi-frame voting.
 - Independently reworked the C++ announcement program (message queue, de-duplication, 20 s timeout, 3 priority levels) so the robot's detection alerts no longer cut off its spoken answers.
 - Selected and integrated an M260C voice module on the Jetson: fixed dropouts from insufficient USB hub power, kept its device name stable across reboots, and deployed speech recognition with the robot SDK.
 - Led the build of the initial Vue 3 + TypeScript front end (15 modules, 27 pages), which the team kept extending after the internship.
